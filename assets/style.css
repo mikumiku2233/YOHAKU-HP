@@ -63,7 +63,6 @@ a[target="_blank"]::after { content: "↗" / ""; display: inline-block; text-dec
 .links small { margin-left: auto; }
 .links span { white-space: nowrap; }
 .button:focus-visible { outline-color: #222; }
-summary:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
 .guide-grid article { grid-column: 1 / -1; }
 .plans {
   padding-block: clamp(42px, 6vw, 96px);
@@ -79,7 +78,7 @@ summary:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
   gap: 8px 24px;
 }
 .plans-heading { justify-content: space-between; align-items: baseline; }
-.plans-heading p, .billing p, .hours-note, .comparison small, .plan-help p {
+.plans-heading p, .billing p, .hours-note, .comparison small {
   margin: 0;
   color: #525252;
   font-size: .9rem;
@@ -140,16 +139,6 @@ summary:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
 .unavailable p { margin: 0; }
 .mobile-label { display: none; }
 .hours-note { margin-block: 16px 26px; }
-.plan-help { border-block: 1px solid #d6d6d6; }
-.plan-help summary { display: flex; align-items: center; justify-content: space-between; cursor: pointer; gap: 10px; padding: 18px 0; list-style: none; }
-.plan-help summary::-webkit-details-marker { display: none; }
-.plan-help summary::after { content: "+"; font: 1.5rem var(--sans); }
-.plan-help[open] summary::after { content: "−"; }
-.plan-help p { margin-bottom: 20px; }
-.term-tables { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 6%; margin-bottom: 18px; }
-.term-tables caption { text-align: left; font: 1.3rem var(--serif); padding-bottom: 10px; }
-.term-tables th, .term-tables td { text-align: right; padding: 9px 0; font-size: .92rem; border-bottom: 1px solid #ddd; font-weight: 400; }
-.term-tables th:first-child { text-align: left; }
 .fees { display: flex; flex-wrap: wrap; gap: 8px 5%; margin: 30px 0 12px; }
 .fees div { display: flex; gap: 16px; align-items: baseline; }
 .fees dt { color: #555; font-size: .9rem; }
@@ -159,7 +148,6 @@ summary:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
 .plan-actions .button { background: #282828; color: white; }
 .plan-actions .button:hover { background: #454545; text-decoration: none; }
 .hero-actions .button, .plan-actions .button { justify-content: center; }
-.plan-help summary:hover { color: #555; }
 @media (max-width: 940px) {
   .comparison thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .comparison, .comparison tbody { display: block; }
@@ -173,11 +161,9 @@ summary:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
   .comparison p { margin-top: 7px; font-size: clamp(.75rem, 3.4vw, .9rem); }
   .comparison .price { font-size: .76rem; }
   .price b { font-size: clamp(24px, 7vw, 34px); }
-  .term-tables { grid-template-columns: 1fr; }
   .fees { display: grid; }
   .fees div { justify-content: space-between; }
   .billing { margin: 18px 0; grid-template-columns: minmax(0, 1fr); }
-  .plan-help summary { font-size: .9rem; }
   .night-hours span { display: block; }
   .night-hours br { display: none; }
 }
