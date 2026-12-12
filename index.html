@@ -10,7 +10,7 @@
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./assets/style.css">
-  <script defer src="./assets/plans.js"></script>
+  <script defer src="./assets/plans.js?v=2"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ</a>
@@ -66,12 +66,12 @@
           </th>
           <td>
             <span class="mobile-label">一般</span>
-            <div class="price"><b>12,800</b> 円／月</div>
+            <div class="price" data-term-price><b>12,800</b> 円／月</div>
             <p>平日 13:00〜23:00<br>土日祝 7:30〜23:00</p>
           </td>
           <td>
             <span class="mobile-label">学生（学割）</span>
-            <div class="price"><b>11,800</b> 円／月</div>
+            <div class="price" data-term-price><b>11,800</b> 円／月</div>
             <p>平日 13:00〜22:30<br>土日祝 7:30〜22:30</p>
           </td>
         </tr>
@@ -87,12 +87,12 @@
           </th>
           <td>
             <span class="mobile-label">一般</span>
-            <div class="price"><b>14,000</b> 円／月</div>
+            <div class="price" data-term-price><b>14,000</b> 円／月</div>
             <p>毎日 24時間</p>
           </td>
           <td>
             <span class="mobile-label">学生（学割）</span>
-            <div class="price"><b>13,000</b> 円／月</div>
+            <div class="price" data-term-price><b>13,000</b> 円／月</div>
             <p>毎日 5:30〜22:30</p>
           </td>
         </tr>
@@ -119,31 +119,6 @@
       </tbody>
     </table>
     <p class="hours-note">18歳未満の方は、学割の有無にかかわらず学生と同じ利用時間です。23時までに帰宅できるよう、移動時間を見込んでご退室ください。</p>
-    <details class="plan-help">
-      <summary>定期の一括料金と割引額を一覧で見る</summary>
-      <p>スタンダードとオールタイムは、学割と定期割引を併用できます。表の金額は各期間の会費総額です。</p>
-      <div class="term-tables">
-        <table>
-          <caption>スタンダード</caption>
-          <thead><tr><th scope="col">期間</th><th scope="col">一般</th><th scope="col">学生（学割）</th></tr></thead>
-          <tbody>
-            <tr data-months="3"><th scope="row">3か月</th><td>36,900円</td><td>33,900円</td></tr>
-            <tr data-months="6"><th scope="row">6か月</th><td>70,800円</td><td>64,800円</td></tr>
-            <tr data-months="12"><th scope="row">1年</th><td>129,600円</td><td>117,600円</td></tr>
-          </tbody>
-        </table>
-        <table>
-          <caption>オールタイム</caption>
-          <thead><tr><th scope="col">期間</th><th scope="col">一般</th><th scope="col">学生（学割）</th></tr></thead>
-          <tbody>
-            <tr data-months="3"><th scope="row">3か月</th><td>40,500円</td><td>37,500円</td></tr>
-            <tr data-months="6"><th scope="row">6か月</th><td>78,000円</td><td>72,000円</td></tr>
-            <tr data-months="12"><th scope="row">1年</th><td>144,000円</td><td>132,000円</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>月払いと比べて、3か月で1,500円、6か月で6,000円、1年で24,000円お得です。</p>
-    </details>
     <dl class="fees">
       <div><dt>入会金</dt><dd>通常 3,300円</dd></div>
       <div><dt>管理費</dt><dd>毎月 0円</dd></div>
